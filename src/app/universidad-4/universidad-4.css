@@ -1,0 +1,54 @@
+/* Colores de la UDB: Azul Marino (#002d5d) y Naranja Salesiano (#ff6600) */
+
+/* Contenedor principal */
+.udb-historia-container {
+    padding: 30px;
+    background-color: #f6f7f8; /* Fondo muy claro y profesional */
+}
+
+/* Jumbotron (Encabezado) */
+.udb-jumbo {
+    background-color: #002d5d; /* Azul Marino UDB */
+    color: white;
+    padding: 50px 20px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Títulos de sección */
+.section-title {
+    color: #002d5d; /* Azul Marino UDB */
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Iconos (Si usas Font Awesome) */
+.section-title i {
+    margin-right: 8px;
+    color: #ff6600; /* Naranja Salesiano para destacar */
+}
+
+/* Estilo para el marco de la foto */
+.udb-photo-frame {
+    width: 100%;
+    height: 350px; 
+    background-color: #e0e0e0;
+    border: 5px solid #ff6600; /* Borde Naranja */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Texto de la foto */
+.udb-text-muted {
+    color: #4a4a4a; 
+}
+
+/* Asegurar buen espaciado en el texto */
+.col-md-7 p {
+    line-height: 1.8;
+    text-align: justify;
+    font-size: 1.05em;
+}

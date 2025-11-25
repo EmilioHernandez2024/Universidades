@@ -1,0 +1,41 @@
+/* Sección Hero (Inicio) */
+.hero-section {
+    background-color: var(--primary-color); /* Fondo Azul Oscuro */
+    background-image: linear-gradient(rgba(31, 58, 147, 0.85), rgba(31, 58, 147, 0.85)), url('/hero.png');; 
+    background-size: cover;
+    background-position: center;
+    color: white; /* Texto blanco para contraste */
+    padding: 120px 0; /* Buen padding vertical para que sea grande */
+    margin-bottom: 30px;
+    border-radius: 0 0 15px 15px; /* Bordes redondeados en la parte inferior */
+}
+
+.hero-title {
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-size: 3.5rem; /* Título muy grande */
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    max-width: 800px;
+    margin: 0 auto 30px auto; /* Centrar subtítulo */
+}
+
+/* Botón de Llamada a la Acción (CTA) */
+.btn-hero-cta {
+    background-color: var(--accent-color); /* Dorado/Amarillo de acento */
+    border-color: var(--accent-color);
+    color: var(--primary-color); /* Texto en color oscuro para contraste */
+    font-weight: bold;
+    padding: 15px 35px;
+    font-size: 1.25rem;
+    transition: all 0.3s ease;
+}
+
+.btn-hero-cta:hover {
+    background-color: #ffb700; /* Ligeramente más oscuro en hover */
+    border-color: #ffb700;
+    transform: translateY(-2px); /* Pequeño efecto 3D */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}

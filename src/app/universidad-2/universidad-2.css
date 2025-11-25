@@ -1,0 +1,50 @@
+/* Colores de la UES: Azul (#0033A0) y Dorado (#FFC72C) */
+
+/* Contenedor principal */
+.ues-historia-container {
+    padding: 30px;
+    background-color: #f0f3f5; /* Fondo gris claro */
+}
+
+/* Jumbotron (Encabezado) */
+.ues-jumbo {
+    background-color: red;
+    color: white;
+    padding: 50px 20px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Títulos de sección */
+.section-title {
+    color: red; 
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+
+
+/* Estilo para el marco de la foto */
+.ues-photo-frame {
+    width: 100%;
+    height: 350px; 
+    background-color: red;
+    border: 5px solid red; 
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Texto de la foto */
+.ues-text-muted {
+    color: #4a4a4a; /* Gris oscuro */
+}
+
+/* Asegurar buen espaciado en el texto */
+.col-md-7 p {
+    line-height: 1.8;
+    text-align: justify;
+    font-size: 1.05em;
+}

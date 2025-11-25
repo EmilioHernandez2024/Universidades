@@ -1,0 +1,54 @@
+/* Colores de la UEES: Azul Claro (#00AEEF) y Azul Oscuro/Navy (#1D3557) */
+
+/* Contenedor principal */
+.uees-historia-container {
+    padding: 30px;
+    background-color: #f0f8ff; /* Fondo muy claro y fresco */
+}
+
+/* Jumbotron (Encabezado) */
+.uees-jumbo {
+    background-color: #00AEEF; /* Azul Cielo/Claro UEES */
+    color: white;
+    padding: 50px 20px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Títulos de sección */
+.section-title {
+    color: #1D3557; /* Azul Oscuro para la tipografía */
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Iconos (Si usas Font Awesome) */
+.section-title i {
+    margin-right: 8px;
+    color: #00AEEF; /* Azul Claro para destacar */
+}
+
+/* Estilo para el marco de la foto */
+.uees-photo-frame {
+    width: 100%;
+    height: 350px; 
+    background-color: #e0e0e0;
+    border: 5px solid #1D3557; /* Borde Azul Oscuro de contraste */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Texto de la foto */
+.uees-text-muted {
+    color: #4a4a4a; 
+}
+
+/* Asegurar buen espaciado en el texto */
+.col-md-7 p {
+    line-height: 1.8;
+    text-align: justify;
+    font-size: 1.05em;
+}

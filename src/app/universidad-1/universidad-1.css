@@ -1,0 +1,44 @@
+/* Contenedor principal */
+.ucad-historia-container {
+    padding: 30px;
+    background-color: #f8f9fa; /* Color de fondo claro */
+}
+
+/* Jumbotron (Encabezado) */
+.ucad-jumbo {
+    background-color: yellow; /* Verde oscuro (color corporativo ficticio) */
+    color: black;
+    padding: 40px 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Títulos de sección */
+.section-title {
+    color: blue;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/* Estilo para el marco de la foto */
+.ucad-photo-frame {
+    width: 100%;
+    height: 300px; /* Altura fija para la imagen */
+    background-color: #cccccc; /* Color de fondo mientras carga la imagen */
+    border: 5px solid blue;
+    border-radius: 8px;
+    overflow: hidden; /* Asegura que la imagen se mantenga dentro del marco */
+}
+
+/* Estilo para las líneas divisorias */
+hr {
+    border-top: 1px solid #e0e0e0;
+}
+
+/* Asegurar buen espaciado en la columna de texto */
+.col-md-6 p {
+    line-height: 1.7;
+    text-align: justify;
+}
